@@ -35,9 +35,9 @@
           <td>{{ filme.duracao }} min</td>
           <td>{{ filme.idDiretor || '—' }}</td>
           <td>
-            <a :to="`/filmes/${filme.idFilme}`" class="btn btn-sm btn-outline-info me-1">
+            <RouterLink :to="`/filmes/${filme.idFilme}`" class="btn btn-sm btn-outline-info me-1">
               Ver
-            </a>
+            </RouterLink>
             <button class="btn btn-sm btn-outline-warning me-1" @click="abrirModal(filme)">
               Editar
             </button>
@@ -102,7 +102,7 @@
 <script setup lang="ts">
 import { ref, onMounted, useTemplateRef } from 'vue'
 import { Modal } from 'bootstrap'
-import { filmeService, diretorService } from '@/services/api.ts'
+import { filmeService, diretorService } from '@/services/api'
 import type Filme from '@/interfaces/Filme'
 import type Diretor from '@/interfaces/Diretor'
 

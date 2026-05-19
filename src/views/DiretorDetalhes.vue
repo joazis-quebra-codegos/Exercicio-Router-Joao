@@ -48,9 +48,9 @@
             <td>{{ filme.ano }}</td>
             <td>{{ filme.duracao }} min</td>
             <td>
-              <a :to="`/filmes/${filme.idFilme}`" class="btn btn-sm btn-outline-info">
+              <RouterLink :to="`/filmes/${filme.idFilme}`" class="btn btn-sm btn-outline-info">
                 Ver
-              </a>
+              </RouterLink>
             </td>
           </tr>
         </tbody>
